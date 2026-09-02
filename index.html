@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Band Website</title>
+
+
+<style>
+*{
+margin:0; padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+font-family:Arial, sans-serif; background:#f4f4f4; color:#333;
+}
+
+
+header{
+background:#1f2937;
+ 
+color:white;
+text-align:center; padding:20px;
+}
+
+
+nav{
+margin-top:10px;
+}
+
+
+nav a{
+color:white;
+text-decoration:none; margin:15px;
+font-weight:bold;
+}
+
+
+nav a:hover{ color:yellow;
+}
+
+
+.container{ width:90%; margin:auto; padding:20px;
+}
+
+
+.band{
+display:flex;
+ 
+background:white; margin-bottom:20px; border-radius:10px; overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.band img{ width:220px; height:300px; object-fit:cover;
+}
+
+
+.band-details{ padding:20px;
+}
+
+
+.band-details h2{ color:#1f2937; margin-bottom:10px;
+}
+
+
+table{
+width:100%;
+border-collapse:collapse; margin-top:20px; background:white;
+}
+ 
+
+table,th,td{
+border:1px solid #ccc;
+}
+
+
+th{
+background:#1f2937; color:white;
+}
+
+
+th,td{
+padding:10px; text-align:center;
+}
+
+
+iframe{
+display:block; margin:auto; margin-top:20px;
+}
+
+
+form{
+background:white; padding:20px; margin-top:30px; border-radius:10px;
+}
+ 
+input,textarea,select{ width:100%; padding:10px; margin:10px 0;
+}
+
+
+button{
+background:#1f2937; color:white; padding:10px 20px; border:none; cursor:pointer;
+}
+
+
+button:hover{ background:#374151;
+}
+
+
+footer{
+background:#1f2937; color:white;
+text-align:center; padding:15px; margin-top:20px;
+}
+</style>
+
+
+</head>
+ 
+
+<body>
+<header>
+<h1>n Music Band Website ´ ç˛ „   </h1>
+
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Band</a>
+<a href="#">Albums</a>
+<a href="#">Contact</a>
+</nav>
+
+
+</header>
+
+
+<div class="container">
+
+
+<div class="band">
+
+
+<img src="https://upload.wikimedia.org/wikipedia/en/0/0b/Coldplay_-_Music_of_the_Spheres.png" alt="Band Album">
+
+
+<div class="band-details">
+
+
+<h2>Coldplay</h2>
+
+
+<p><b>Genre:</b> Pop Rock / Alternative Rock</p>
+
+
+<p><b>Formed:</b> 1997</p>
+ 
+<
+p><b>Popularity:</b> ★★★★★ (4.9/5)</p>
+
+
+<p>
+Coldplay is one of the world's most popular bands, known for their inspiring lyrics, energetic live performances, and chart-topping albums such as <i>A Rush of Blood to the Head</i>, <i>Ghost Stories</i>, and <i>Music of the Spheres</i>.
+</p>
+
+
+</div>
+
+
+</div>
+
+
+<h2>Popular Albums</h2>
+
+
+<table>
+
+
+<tr>
+<th>Album</th>
+<th>Genre</th>
+<th>Rating</th>
+<th>Year</th>
+</tr>
+
+
+<tr>
+<td>Parachutes</td>
+<td>Alternative Rock</td>
+ 
+
+
+
+<td>4.8/5</td>
+<td>2000</td>
+</tr>
+<tr>
+<td>A Rush of Blood to the Head</td>
+<td>Rock</td>
+<td>4.9/5</td>
+<td>2002</td>
+</tr>
+
+
+<tr>
+<td>Music of the Spheres</td>
+<td>Pop Rock</td>
+<td>4.7/5</td>
+<td>2021</td>
+</tr>
+
+
+</table>
+
+
+<h2 style="margin-top:30px;">Official Music Video</h2>
+
+
+<iframe width="700" height="400" src="https://www.youtube.com/embed/3JZ_D3ELwOQ" allowfullscreen>
+</iframe>
+ 
+<h2 style="margin-top:30px;">Band Popularity</h2>
+
+
+
+
+<progress value="95" max="100"></progress>
+<h2 style="margin-top:30px;">Fan Feedback</h2>
+
+
+<form>
+
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email">
+
+
+<label>Rate the Band</label>
+
+
+<select>
+<option>★★★★★</option>
+<option>★★★★</option>
+<option>★★★</option>
+<option>★★</option>
+<option>★</option>
+</select>
+
+
+<label>Your Comments</label>
+
+
+<textarea rows="5" placeholder="Write your feedback"></textarea>
+ 
+
+<button type="reset">Reset</button>
+
+
+</form>
+
+
+</div>
+
+
+<footer>
+
+
+<p>© 2026 Music Band Website | Designed using HTML & CSS</p>
+
+
+</footer>
+
+
+</body>
+</html>
